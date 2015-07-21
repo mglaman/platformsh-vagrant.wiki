@@ -1,0 +1,1 @@
+This documents the commands provided by `platform-vagrant`.
