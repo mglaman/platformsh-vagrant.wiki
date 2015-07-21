@@ -1,0 +1,1 @@
+Welcome to the platformsh-vagrant wiki! Document the things!
