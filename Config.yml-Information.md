@@ -1,0 +1,1 @@
+In order to use this project, you need to copy ````config.example.yml```` to ````config.yml```` and adjust some information.
